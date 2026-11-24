@@ -6,6 +6,7 @@ import PrivacyPolicy from "@/features/marketing/ui/page/PrivacyPolicy.page";
 import ExplorePage from "@/features/explore/ui/page/Explore.page";
 import PublicLayout from "@/shared/components/layouts/public-layout";
 import NotfoundPage from "@/features/marketing/ui/page/Notfound.page";
+import BlogDetail from "@/features/blog/ui/pages/BlogDetail.page";
 
 const usePublicRoutes = () => {
   const publicRoutes = [
@@ -16,6 +17,10 @@ const usePublicRoutes = () => {
         {
           index: true,
           element: <MarketingPage />,
+        },
+        {
+          path: "/blog/:id",
+          element: <BlogDetail />,
         },
         // {
         //   path: "/explore",

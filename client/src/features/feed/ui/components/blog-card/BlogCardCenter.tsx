@@ -17,7 +17,7 @@ const BlogCardCenter = ({ article }: BlogCardCenterProps) => {
           {article.description}
         </p>
       </div>
-      <div className="h-32 w-72 rounded-sm bg-neutral-100"></div>
+      <div className="h-32 w-72 rounded-sm bg-neutral-100 dark:bg-neutral-800"></div>
     </Link>
   );
 };

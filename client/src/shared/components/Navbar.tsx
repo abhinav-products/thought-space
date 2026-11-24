@@ -5,6 +5,7 @@ import { Button } from "@/shared/components/ui/button";
 import { cn } from "cn";
 import { Plus } from "lucide-react";
 import { Link, useNavigate } from "react-router";
+import { ModeToggle } from "./ui/mode-toggle";
 
 const Navbar = ({ className }: { className?: string }) => {
   const navigate = useNavigate();
@@ -13,7 +14,10 @@ const Navbar = ({ className }: { className?: string }) => {
 
   return (
     <header
-      className={cn("flex h-14 w-full items-center justify-between sticky top-0 bg-white z-10", className)}
+      className={cn(
+        "sticky top-0 z-10 flex h-14 w-full items-center justify-between bg-white dark:bg-black",
+        className,
+      )}
     >
       <div className="flex w-full items-center gap-8">
         <Logo />
@@ -27,10 +31,11 @@ const Navbar = ({ className }: { className?: string }) => {
             </Link> */}
           </nav>
         )}
-        {isAuthenticated && <SearchField />}
+        {/* {isAuthenticated && <SearchField />} */}
       </div>
 
       <div className="flex items-center gap-4">
+        <ModeToggle />
         {isAuthenticated ? (
           <div className="flex items-center gap-3">
             <Button
