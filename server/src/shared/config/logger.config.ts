@@ -1,17 +1,18 @@
 import pino from 'pino';
-import env from './env.config.js';
+
+const isDevelopment = process.env.NODE_ENV === 'development';
 
 const logger = pino({
-  level: env.IS_PROD ? 'info' : 'debug',
-  transport: {
-    target: 'pino-pretty',
-    options: {
-      colorize: true,
-      translateTime: 'SYS:standard',
-      ignore: 'pid,hostname',
+  level: process.env.LOG_LEVEL || 'info',
+
+  ...(isDevelopment && {
+    transport: {
+      target: 'pino-pretty',
+      options: {
+        colorize: true,
+      },
     },
-  },
-  timestamp: env.IS_PROD,
+  }),
 });
 
 export default logger;
