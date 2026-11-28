@@ -70,6 +70,7 @@
 const MarketingPage = () => {
   return (
     <main className="overflow-hidden bg-background text-foreground">
+
       {/* Hero */}
       {/* <section className="mx-auto max-w-7xl px-5 pt-20 pb-24 md:px-8 md:pt-28 md:pb-32">
         <div className="mx-auto max-w-4xl text-center">

@@ -2,14 +2,15 @@
 node_modules
 **/node_modules
 
+**/dist
+
 .git
 .github
+.gitignore
 
+.env
+.env.*
 **/.env
 **/.env.*
 
-**/dist
-server/public
-
 .DS_Store
-npm-debug.log

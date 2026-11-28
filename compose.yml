@@ -1,0 +1,30 @@
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: development
+
+    container_name: thought-space-dev
+
+    ports:
+      - "3000:3000"
+
+    environment:
+      NODE_ENV: development
+      PORT: 3000
+
+    volumes:
+      # Sync local source code
+      - .:/app
+
+      # Preserve container dependencies
+      - client_node_modules:/app/client/node_modules
+      - server_node_modules:/app/server/node_modules
+
+    restart: unless-stopped
+
+volumes:
+  client_node_modules:
+  server_node_modules:
