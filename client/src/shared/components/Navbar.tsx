@@ -1,10 +1,10 @@
 import LoginBtn from "@/shared/components/btns/login-btn";
 import Logo from "@/shared/components/Logo";
-import SearchField from "@/shared/components/SearchField";
+// import SearchField from "@/shared/components/SearchField";
 import { Button } from "@/shared/components/ui/button";
 import { cn } from "cn";
 import { Plus } from "lucide-react";
-import { Link, useNavigate } from "react-router";
+import { useNavigate } from "react-router";
 import { ModeToggle } from "./ui/mode-toggle";
 
 const Navbar = ({ className }: { className?: string }) => {

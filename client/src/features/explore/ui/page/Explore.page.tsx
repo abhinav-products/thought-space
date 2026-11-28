@@ -1,125 +1,125 @@
-import { useState } from "react";
-import { Link } from "react-router";
-import {
-  ArrowRight,
-  Bookmark,
-  Clock3,
-  Flame,
-  Heart,
-  MessageCircle,
-  Search,
-  Sparkles,
-  TrendingUp,
-} from "lucide-react";
+// import { useState } from "react";
+// import { Link } from "react-router";
+// import {
+// ArrowRight,
+// Bookmark,
+// Clock3,
+// Flame,
+// Heart,
+// MessageCircle,
+// Search,
+// Sparkles,
+// TrendingUp,
+// } from "lucide-react";
 
-const categories = [
-  "All",
-  "Technology",
-  "Programming",
-  "Design",
-  "Productivity",
-  "Business",
-  "Personal Growth",
-];
+// const categories = [
+//   "All",
+//   "Technology",
+//   "Programming",
+//   "Design",
+//   "Productivity",
+//   "Business",
+//   "Personal Growth",
+// ];
 
-const articles = [
-  {
-    id: 1,
-    title: "The Art of Building Things That Last",
-    description:
-      "Why focusing on fundamentals, consistency, and thoughtful decisions matters more than chasing the latest trends.",
-    author: "Alex Morgan",
-    initials: "AM",
-    date: "Nov 17, 2026",
-    readTime: "6 min read",
-    category: "Personal Growth",
-    likes: 124,
-    comments: 18,
-    featured: true,
-  },
-  {
-    id: 2,
-    title: "Understanding React Beyond the Basics",
-    description:
-      "A practical look at how React actually works, from reconciliation to component architecture and state management.",
-    author: "Sarah Chen",
-    initials: "SC",
-    date: "Nov 16, 2026",
-    readTime: "8 min read",
-    category: "Programming",
-    likes: 89,
-    comments: 12,
-    featured: false,
-  },
-  {
-    id: 3,
-    title: "Designing Interfaces for Real People",
-    description:
-      "Good design isn't just about looking beautiful. It's about making complex interactions feel natural and effortless.",
-    author: "Daniel Kim",
-    initials: "DK",
-    date: "Nov 15, 2026",
-    readTime: "5 min read",
-    category: "Design",
-    likes: 67,
-    comments: 9,
-    featured: false,
-  },
-  {
-    id: 4,
-    title: "What AI Means for the Future of Development",
-    description:
-      "Exploring how AI tools are changing software development and what developers should focus on next.",
-    author: "Jessica Lee",
-    initials: "JL",
-    date: "Nov 14, 2026",
-    readTime: "7 min read",
-    category: "Technology",
-    likes: 203,
-    comments: 31,
-    featured: false,
-  },
-  {
-    id: 5,
-    title: "Building Better Habits as a Developer",
-    description:
-      "Small changes to your daily workflow that can make a significant difference in your long-term growth.",
-    author: "Michael Scott",
-    initials: "MS",
-    date: "Nov 13, 2026",
-    readTime: "4 min read",
-    category: "Productivity",
-    likes: 56,
-    comments: 7,
-    featured: false,
-  },
-];
+// const articles = [
+//   {
+//     id: 1,
+//     title: "The Art of Building Things That Last",
+//     description:
+//       "Why focusing on fundamentals, consistency, and thoughtful decisions matters more than chasing the latest trends.",
+//     author: "Alex Morgan",
+//     initials: "AM",
+//     date: "Nov 17, 2026",
+//     readTime: "6 min read",
+//     category: "Personal Growth",
+//     likes: 124,
+//     comments: 18,
+//     featured: true,
+//   },
+//   {
+//     id: 2,
+//     title: "Understanding React Beyond the Basics",
+//     description:
+//       "A practical look at how React actually works, from reconciliation to component architecture and state management.",
+//     author: "Sarah Chen",
+//     initials: "SC",
+//     date: "Nov 16, 2026",
+//     readTime: "8 min read",
+//     category: "Programming",
+//     likes: 89,
+//     comments: 12,
+//     featured: false,
+//   },
+//   {
+//     id: 3,
+//     title: "Designing Interfaces for Real People",
+//     description:
+//       "Good design isn't just about looking beautiful. It's about making complex interactions feel natural and effortless.",
+//     author: "Daniel Kim",
+//     initials: "DK",
+//     date: "Nov 15, 2026",
+//     readTime: "5 min read",
+//     category: "Design",
+//     likes: 67,
+//     comments: 9,
+//     featured: false,
+//   },
+//   {
+//     id: 4,
+//     title: "What AI Means for the Future of Development",
+//     description:
+//       "Exploring how AI tools are changing software development and what developers should focus on next.",
+//     author: "Jessica Lee",
+//     initials: "JL",
+//     date: "Nov 14, 2026",
+//     readTime: "7 min read",
+//     category: "Technology",
+//     likes: 203,
+//     comments: 31,
+//     featured: false,
+//   },
+//   {
+//     id: 5,
+//     title: "Building Better Habits as a Developer",
+//     description:
+//       "Small changes to your daily workflow that can make a significant difference in your long-term growth.",
+//     author: "Michael Scott",
+//     initials: "MS",
+//     date: "Nov 13, 2026",
+//     readTime: "4 min read",
+//     category: "Productivity",
+//     likes: 56,
+//     comments: 7,
+//     featured: false,
+//   },
+// ];
 
-const trendingTopics = [
-  { name: "Web Development", articles: "1.2k" },
-  { name: "Artificial Intelligence", articles: "980" },
-  { name: "UI/UX Design", articles: "740" },
-  { name: "Productivity", articles: "520" },
-  { name: "Startups", articles: "390" },
-];
+// const trendingTopics = [
+//   { name: "Web Development", articles: "1.2k" },
+//   { name: "Artificial Intelligence", articles: "980" },
+//   { name: "UI/UX Design", articles: "740" },
+//   { name: "Productivity", articles: "520" },
+//   { name: "Startups", articles: "390" },
+// ];
 
 const ExplorePage = () => {
-  const [activeCategory, setActiveCategory] = useState("All");
-  const [searchQuery, setSearchQuery] = useState("");
+  // const [activeCategory, setActiveCategory] = useState("All");
+  // const [searchQuery, setSearchQuery] = useState("");
 
-  const filteredArticles = articles.filter((article) => {
-    const matchesCategory =
-      activeCategory === "All" || article.category === activeCategory;
+  // const filteredArticles = articles.filter((article) => {
+  //   const matchesCategory =
+  //     activeCategory === "All" || article.category === activeCategory;
 
-    const matchesSearch =
-      article.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      article.description.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      article.author.toLowerCase().includes(searchQuery.toLowerCase());
+  //   const matchesSearch =
+  //     article.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
+  //     article.description.toLowerCase().includes(searchQuery.toLowerCase()) ||
+  //     article.author.toLowerCase().includes(searchQuery.toLowerCase());
 
-    return matchesCategory && matchesSearch;
-  });
+  //   return matchesCategory && matchesSearch;
+  // });
 
-  const featuredArticle = articles.find((article) => article.featured);
+  // const featuredArticle = articles.find((article) => article.featured);
 
   return (
     <main className="min-h-screen bg-background text-foreground">
@@ -408,6 +408,6 @@ const ExplorePage = () => {
   );
 };
 
-const CompassIcon = () => <Flame className="size-4" />;
+// const CompassIcon = () => <Flame className="size-4" />;
 
 export default ExplorePage;

@@ -1,43 +1,43 @@
-import {
-  ArrowRight,
-  Clock3,
-  FileText,
-  FolderOpen,
-  Plus,
-  Sparkles,
-  Star,
-  MoreHorizontal,
-  PenLine,
-} from "lucide-react";
-import { useNavigate } from "react-router";
-import { Button } from "@/shared/components/ui/button";
+// import {
+//   ArrowRight,
+//   Clock3,
+//   FileText,
+//   FolderOpen,
+//   Plus,
+//   Sparkles,
+//   Star,
+//   MoreHorizontal,
+//   PenLine,
+// } from "lucide-react";
+// import { useNavigate } from "react-router";
+// import { Button } from "@/shared/components/ui/button";
 
-const recentDocuments = [
-  {
-    id: 1,
-    title: "Getting started with React",
-    description: "My notes and thoughts about learning React...",
-    updatedAt: "Edited 2 hours ago",
-    status: "Published",
-  },
-  {
-    id: 2,
-    title: "Ideas for my next project",
-    description: "A collection of ideas worth exploring...",
-    updatedAt: "Edited yesterday",
-    status: "Draft",
-  },
-  {
-    id: 3,
-    title: "Understanding system design",
-    description: "Breaking down complex system design concepts...",
-    updatedAt: "Edited 3 days ago",
-    status: "Draft",
-  },
-];
+// const recentDocuments = [
+//   {
+//     id: 1,
+//     title: "Getting started with React",
+//     description: "My notes and thoughts about learning React...",
+//     updatedAt: "Edited 2 hours ago",
+//     status: "Published",
+//   },
+//   {
+//     id: 2,
+//     title: "Ideas for my next project",
+//     description: "A collection of ideas worth exploring...",
+//     updatedAt: "Edited yesterday",
+//     status: "Draft",
+//   },
+//   {
+//     id: 3,
+//     title: "Understanding system design",
+//     description: "Breaking down complex system design concepts...",
+//     updatedAt: "Edited 3 days ago",
+//     status: "Draft",
+//   },
+// ];
 
 const HomePage = () => {
-  const navigate = useNavigate();
+  // const navigate = useNavigate();
 
   return (
     <main className="min-h-screen bg-background text-foreground">

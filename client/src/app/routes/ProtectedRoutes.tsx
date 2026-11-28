@@ -1,5 +1,5 @@
 import MainLayout from "@/shared/components/layouts/main-layout";
-import HomePage from "../../features/home/ui/page/Home.page";
+// import HomePage from "../../features/home/ui/page/Home.page";
 import FeedPage from "@/features/feed/ui/page/Feed.page";
 
 const useProtectedRoutes = () => {
