@@ -5,12 +5,9 @@ import securityMiddleware from '@/shared/middlewares/security.middleware.js';
 import staticMiddleware from '@/shared/middlewares/static.middleware.js';
 import notFoundMiddleware from '@/shared/middlewares/not-found.middleware.js';
 import errorMiddleware from '@/shared/middlewares/error.middleware.js';
-import liveReloadMiddleware from './shared/middlewares/live-reload.middleware.js';
 
 function createApp() {
   const app = express();
-
-  liveReloadMiddleware(app);
 
   appMiddleware(app);
   securityMiddleware(app);
